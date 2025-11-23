@@ -1,0 +1,20 @@
+.bg-body-tertiary {
+   background-color: brown !important;
+}
+
+nav a{
+   color: white !important
+}
+
+.navbar-brand {
+   font-weight: 700;
+}
+
+.nav-link {
+   cursor: pointer;
+}
+
+#cartel-elige {
+   color: #a9a9a9dd !important;
+   font-weight: 500;
+}
